@@ -1,0 +1,10 @@
+# Core packages with resolved dependencies
+SpeechRecognition==3.10.0
+gTTS==2.4.0
+googletrans==3.0.0  # Use stable version instead of RC
+pyttsx3==2.90
+pydub==0.25.1
+numpy==1.24.3
+pyaudio==0.2.13
+langdetect==1.0.9
+playsound==1.2.2

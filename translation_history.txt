@@ -1,0 +1,14 @@
+
+[2026-02-10 10:35:44]
+From: en
+Original: how are you
+To: es
+Translated: how are you
+--------------------------------------------------
+
+[2026-02-10 10:36:37]
+From: en
+Original: what is the Manohar Lohar lesson
+To: es
+Translated: what is the Manohar Lohar lesson
+--------------------------------------------------
